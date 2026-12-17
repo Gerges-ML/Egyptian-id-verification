@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+*.log
+runs/
+outputs/
+# never commit real ID cards, portraits or embeddings
+samples/private/
+*.npy
