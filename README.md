@@ -31,7 +31,6 @@ and, experimentally, **checks that the person in front of a webcam resembles the
 | **My contribution** | Trained the three detectors, designed the pipeline, rewrote the original prototype into a tested package (see [CHANGELOG](CHANGELOG.md)) |
 | **Honest scope** | Educational prototype: no liveness check, no authenticity check, no end-to-end evaluation yet |
 
-> [!WARNING]
 > This is a learning and portfolio project. It cannot tell whether a card is genuine and it has no
 > anti-spoofing protection. **Do not use it to make real identity decisions.** See [Limitations](#limitations).
 
