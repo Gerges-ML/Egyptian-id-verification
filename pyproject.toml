@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "egyptian-id-verification"
+version = "0.2.0"
+description = "Egyptian national ID card reading with three fine-tuned YOLOv8 detectors, EasyOCR and experimental face matching."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Gerges Emad" }]
+keywords = ["computer-vision", "yolov8", "ocr", "face-recognition", "egypt"]
+dependencies = [
+  "numpy",
+  "opencv-python",
+  "Pillow",
+  "ultralytics>=8.2,<9",
+  "easyocr",
+  "insightface",
+  "onnxruntime",
+]
+
+[project.optional-dependencies]
+api = ["fastapi", "uvicorn", "python-multipart"]
+dev = ["pytest", "ruff", "fastapi", "python-multipart", "httpx", "pyyaml"]
+
+[project.scripts]
+egid = "egyptian_id.cli:main"
+egid-gui = "egyptian_id.gui:main"
+
+[project.urls]
+Repository = "https://github.com/Gerges-ML/egyptian-id-verification"
+
+[tool.setuptools.packages.find]
+include = ["egyptian_id*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

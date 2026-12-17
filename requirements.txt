@@ -1,0 +1,7 @@
+numpy
+opencv-python
+Pillow
+ultralytics>=8.2,<9
+easyocr
+insightface
+onnxruntime
